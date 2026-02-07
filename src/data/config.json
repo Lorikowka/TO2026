@@ -1,0 +1,38 @@
+[
+  {
+    "classID": "b10",
+    "label": "B10",
+    "strengthMPa": 12.9,
+    "description": "Подготовительные слои, дорожки"
+  },
+  {
+    "classID": "b15",
+    "label": "B15",
+    "strengthMPa": 19.6,
+    "description": "Фундаменты заборов, стяжки"
+  },
+  {
+    "classID": "b25",
+    "label": "B25",
+    "strengthMPa": 32.9,
+    "description": "Фундаменты домов, колонны"
+  },
+  {
+    "classID": "b40",
+    "label": "B40",
+    "strengthMPa": 52.4,
+    "description": "Высотные здания, бассейны"
+  },
+  {
+    "classID": "b60",
+    "label": "B60",
+    "strengthMPa": 78.5,
+    "description": "Опоры мостов, хранилища"
+  },
+  {
+    "classID": "b90",
+    "label": "B90",
+    "strengthMPa": 117.8,
+    "description": "ГЭС, объекты спецназначения"
+  }
+]
